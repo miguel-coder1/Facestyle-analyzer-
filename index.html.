@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FaceStyle Analyzer - Discover Your Best Look</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/face-api.js/0.22.2/face-api.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FaceStyle Analyzer</h1>
+            <p>Your professional guide to face shape, style suggestions, and personal enhancement.</p>
+        </header>
+        <main>
+            <section id="upload-section">
+                <label for="upload">Upload Your Photo:</label>
+                <input type="file" id="upload" accept="image/*">
+                <p>Or use your webcam:</p>
+                <button id="webcam-btn">Use Webcam</button>
+            </section>
+            <section id="analysis-section" style="display: none;">
+                <video id="video" width="720" height="560" autoplay muted style="display: none;"></video>
+                <canvas id="canvas" width="720" height="560"></canvas>
+                <button id="analyze-btn">Analyze My Face</button>
+            </section>
+            <section id="results-section" style="display: none;">
+                <h2>Your Analysis Results</h2>
+                <div id="results"></div>
+                <button id="reset-btn">Try Another Photo</button>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2025 FaceStyle Analyzer. All rights reserved. Host for free on GitHub Pages.</p>
+            <p>Powered by advanced image processing technology. For best results, use a clear, front-facing photo with good lighting.</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
